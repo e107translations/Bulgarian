@@ -6,3 +6,6 @@ define("LAN_PLUGIN_SOCIAL_SIGNIN", "Вход с:");
 define("LAN_PLUGIN_SOCIAL_XUP_SIGNUP", "Вход с вашия [x] профил");
 define("LAN_PLUGIN_SOCIAL_XUP_REG", "Регистрация с вашия [x] профил");
 define("LAN_PLUGIN_SOCIAL_NAME", "Социални мрежи");
+
+// e107 v2.3.14
+define("LAN_PLUGIN_SOCIAL_PERMISSION", "Доставчици на вход чрез социални мрежи, връзки към социалните профили на сайта и настройки за споделяне и уиджети");

@@ -151,3 +151,6 @@ define("LAN_LOGOUT_REFUSED_TOKEN_MISSING", "Не сте излезли от пр
 define("LAN_LOGOUT_CONFIRM_QUESTION", "Сигурни ли сте, че искате да излезете?");
 define("LAN_SANITISED", "Санитизирано");
 define("LAN_LINK_SCRIPT_SCHEME_REFUSED", "Само потребители от класа, който има право да публикува &lt;script&gt; и подобни тагове, могат да записват адрес, започващ с javascript:, vbscript: или data:.");
+
+// e107 v2.3.14
+define("LAN_UNSUBSCRIBE_SIGN_IN", "Тази връзка за отписване вече не може да се използва. Влезте в профила си, за да управлявате абонаментите си в [настройките си].");

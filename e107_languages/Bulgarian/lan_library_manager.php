@@ -20,3 +20,6 @@ define('LAN_LIBRARY_MANAGER_29', 'Път до библиотеката');
 define('LAN_LIBRARY_MANAGER_30', 'Настройки на CDN');
 define('LAN_LIBRARY_MANAGER_31', 'Използване на CDN за основните библиотеки');
 define('LAN_LIBRARY_MANAGER_32', 'CDN доставчик');
+
+// e107 v2.3.14
+define("LAN_LIBRARY_MANAGER_FRONT_END", "Публична част: [x]");

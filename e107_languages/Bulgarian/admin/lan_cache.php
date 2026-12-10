@@ -31,3 +31,6 @@ define("CACLAN_27", "Изчистване на кеша на браузъра");
 define("CACLAN_28", "JS/CSS кеш");
 define("CACLAN_29", "Обединяване и кеширане на JavaScript файловете и CSS стиловете.");
 define("CACLAN_30", "Изчистване на JS/CSS кеша");
+
+// e107 v2.3.14
+define("CACLAN_EMPTY_SOURCE", "Изчистване на кеша на изходния код");

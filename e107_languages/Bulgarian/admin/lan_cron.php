@@ -127,3 +127,6 @@ define("LAN_CRON_SETUP_CONTROL_PANEL", "Контролен панел");
 define("LAN_CRON_SETUP_SCHTASKS_ACCOUNT_NOTE", "Task Scheduler изпълнява командата с избрания от вас акаунт; използвайте акаунт, който има достъп за четене до файловете на сайта.");
 define("LAN_CRON_SETUP_CURL_EXE_NOTE", "curl.exe е включен в Windows 10 и по-новите версии; при по-стари системи използвайте опцията PHP от команден ред.");
 define("LAN_CRON_TOKEN_REGENERATED", "Генериран е нов cron токен. Обновете командата в планировчика на сървъра.");
+
+// e107 v2.3.14
+define("LAN_CRON_SCHEDULE_REFUSED", "Графикът не беше запазен, защото съдържа стойност, която не е сред разрешените опции.");

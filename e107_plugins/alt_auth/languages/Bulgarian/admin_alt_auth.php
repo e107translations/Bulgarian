@@ -84,15 +84,15 @@ define('LAN_ALT_79', 'Ако потребителят съществува в о
 define('LAN_ALT_80', 'Порт: ');
 
 define('IMPORTDB_LAN_2', 'Обикновен текст');
-define('IMPORTDB_LAN_3', 'Joomla salted');
-define('IMPORTDB_LAN_4', 'Mambo salted');
+define("IMPORTDB_LAN_3", "Joomla със salt");
+define("IMPORTDB_LAN_4", "Mambo със salt");
 define('IMPORTDB_LAN_5', 'SMF (SHA1)');
 define('IMPORTDB_LAN_6', 'Общ SHA1');
 define('IMPORTDB_LAN_7', 'MD5 (оригинален e107)');
 define('IMPORTDB_LAN_8', 'e107 salted (опция 2.0 и по-нова)');
-define('IMPORTDB_LAN_12', 'PHPBB2/PHPBB3 salted');
-define('IMPORTDB_LAN_13', 'WordPress salted');
-define('IMPORTDB_LAN_14', 'Magento salted');
+define("IMPORTDB_LAN_12", "PHPBB2/PHPBB3 със salt");
+define("IMPORTDB_LAN_13", "WordPress със salt");
+define("IMPORTDB_LAN_14", "Magento със salt");
 
 define('LAN_ALT_FALLBACK', 'Използване на вторично удостоверяване');
 define('LAN_ALT_FAIL', 'Неуспешен вход');

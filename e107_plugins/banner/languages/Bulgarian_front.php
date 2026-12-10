@@ -14,3 +14,8 @@ define("BANNERLAN_30", "Неограничено");
 define("BANNERLAN_31", "Неприложимо");
 define("BANNERLAN_35", "IP адреси на кликванията");
 define("BANNERLAN_39", "Към този банер няма зададено изображение.");
+
+// e107 v2.3.14
+define("BANNERLAN_STATS_VISIBILITY", "Видимост");
+define("BANNERLAN_STATS_START", "Начало");
+define("BANNERLAN_STATS_END", "Край");

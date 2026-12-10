@@ -66,7 +66,7 @@ define("FS_LAN_5", "Създаване на snapshot на текущи или о
 define("FS_LAN_6", "Текущи");
 define("FS_LAN_7", "Остарели");
 define("FS_LAN_8", "Създаване на snapshot");
-define("FS_LAN_9", "Snapshot");
+define("FS_LAN_9", "Моментна снимка");
 define("FS_LAN_10", "Snapshot е създаден");
 define("FS_LAN_11", "Snapshot е създаден успешно.");
 define("FS_LAN_12", "Връщане към основната страница");

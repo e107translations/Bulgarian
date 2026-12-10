@@ -11,3 +11,6 @@ define("FORUM_LAN_URL_DEFAULT_DESCR", "URL адреси от тип GET без �
 
 define("FORUM_LAN_URL_REWRITE_LABEL", "SEF URL адреси на форума (В РАЗРАБОТКА)");
 define("FORUM_LAN_URL_REWRITE_DESCR", "Примери:<br />В РАЗРАБОТКА");
+
+// e107 v2.3.14
+define("LAN_PLUGIN_FORUM_PERMISSION", "Форуми, публикации, правила, настройки и модератори, както и сигнали за публикации");
